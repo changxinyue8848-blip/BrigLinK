@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="false"
+        android:label="BrigLinK 示例扩展">
+
+        <!--
+            关键三行：宿主靠它们发现并加载本扩展。
+            1. briglink.extension.entry   入口类（实现 BrigLinkEntryPoint 或 BrigLinkExtension）
+            2. briglink.extension.apiVersion  编译时对照的契约版本
+            两个 value 都必须是字符串常量
+        -->
+        <meta-data
+            android:name="briglink.extension.entry"
+            android:value="com.example.briglink.demo.DemoEntry" />
+        <meta-data
+            android:name="briglink.extension.apiVersion"
+            android:value="1" />
+
+        <!-- 声明扩展 action，宿主的包可见性查询才能看到本 APK -->
+        <service
+            android:name=".ExtensionDiscoveryService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.bubblelens.app.action.EXTENSION" />
+            </intent-filter>
+        </service>
+    </application>
+
+</manifest>

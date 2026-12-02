@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.onnx binary
+*.apk binary
+*.aab binary
+*.zip binary
+gradlew text eol=lf

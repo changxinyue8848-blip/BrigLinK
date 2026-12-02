@@ -1,0 +1,31 @@
+*.iml
+# 构建输出：不写死具体模块名，:api 与 :sample-extension 同样适用
+build/
+.gradle/
+/local.properties
+/.idea
+/captures
+.externalNativeBuild
+.cxx
+*.jks
+*.keystore
+keystore.properties
+release-key.jks
+
+# Kotlin 编译缓存
+.kotlin/
+.cxx/
+
+# 根目录临时产物：UI dump 与截图草稿，不属于源码
+/*.xml
+/*.png
+/$null
+
+# 系统垃圾
+Thumbs.db
+.DS_Store
+
+# 安装包走 GitHub Release 附件，不进版本库
+/*.apk
+/*.aab
+*.zip
