@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Trusted third-party extension certificate SHA-256 fingerprints.
+        Keep this empty for same-signature extensions only. Add a fingerprint only
+        after reviewing an extension's source and build artifacts.
+    -->
+    <string-array name="trusted_extension_signatures" />
+</resources>
