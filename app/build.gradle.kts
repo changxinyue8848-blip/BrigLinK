@@ -77,7 +77,7 @@ dependencies {
     // 对外扩展契约。app 与所有第三方扩展共用同一份接口定义。
     implementation(project(":api"))
 
-    implementation("androidx.appcompat:appcompat:1.7.0")
+    implementation("androidx.appcompat:appcompat:1.8.0")
     implementation("androidx.core:core-ktx:1.15.0")
     implementation("androidx.activity:activity-ktx:1.10.0")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
