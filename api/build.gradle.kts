@@ -24,5 +24,5 @@ android {
 
 dependencies {
     // 扩展 APK 只编译期依赖本模块；运行时由宿主提供实现。
-    compileOnly("androidx.annotation:annotation:1.9.1")
+    compileOnly("androidx.annotation:annotation:1.11.0")
 }
